@@ -1,0 +1,23 @@
+# 课程原表：仅本地运行，不上传仓库，也不放入提交材料
+data/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter 缓存
+.ipynb_checkpoints/
+
+# 系统与编辑器缓存
+.DS_Store
+__MACOSX/
+.obsidian/
+.vscode/
+*.swp
+
+# 运行日志中的临时文件
+logs/*.tmp
+
+# 本地备份的原始 Notebook（未作答版本）
+*.原始备份.ipynb
